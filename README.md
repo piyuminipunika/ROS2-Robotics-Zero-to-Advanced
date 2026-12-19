@@ -55,6 +55,8 @@ Explore autonomous exploration and advanced robotics applications.
 | 03 | [Turtlesim Services Practical](01-ROS2-Foundations/03-Turtlesim-Services-Practical/README.md) |
 | 04 | [Foundations Quiz Revision](01-ROS2-Foundations/04-Foundations-Quiz-Revision/README.md) |
 | 05 | [Understanding ROS 2 Actions](01-ROS2-Foundations/05-ROS2-Actions/README.md) |
+| 06 | [Understanding ROS 2 Parameters](01-ROS2-Foundations/06-ROS2-Parameters/README.md) |
+| 07 | [Understanding ROS 2 Launch Files](01-ROS2-Foundations/07-ROS2-Launch-Files/README.md) |
 
 More tutorials will be added as the learning journey progresses.
 
